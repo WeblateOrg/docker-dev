@@ -2,7 +2,7 @@
 #
 # SPDX-License-Identifier: MIT
 
-FROM weblate/base:2026.52.0@sha256:a08606cbfeec26314bf41c85f5a4cf5c230559ed3ba81d218d54db91131066ec
+FROM weblate/base:2026.53.0@sha256:67dc9850ac6df8c9e9fcdc71a86837c3c8de1e43dacaccf97107c0728ff0e8ba
 ARG TARGETARCH
 
 LABEL name="Weblate Dev"
